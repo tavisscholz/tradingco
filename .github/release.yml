@@ -1,0 +1,32 @@
+changelog:
+  exclude:
+    labels:
+      - noise
+      - duplicate
+      - wontfix
+    authors:
+      - github-actions[bot]
+      - lovable-dev[bot]
+  categories:
+    - title: Milestones
+      labels:
+        - milestone
+    - title: New features
+      labels:
+        - type:feature
+        - enhancement
+    - title: Fixes
+      labels:
+        - type:fix
+        - bug
+    - title: Design and content
+      labels:
+        - type:design
+        - type:content
+    - title: Infrastructure and dependencies
+      labels:
+        - type:infra
+        - type:deps
+    - title: Other changes
+      labels:
+        - "*"
